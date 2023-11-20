@@ -1,5 +1,12 @@
 Welcome to my Spring-Boot journal!
 
+# 2:4) Spring MVC
+A record is a class which serves only to store immutable data. They can make storing data much easier and less complex. In our content calendar, we created a record for our content, which takes several parameters describing each piece of content. An enum contains a set of predefined, related values. For example, in our content calendar we created an enum to represent the progress status of our content, containing the values IDEA, IN_PROGRESS, COMPLETED, and PUBLISHED. 
+
+# 2.3) Application Context
+Link to documentation: https://docs.spring.io/spring-framework/reference/.
+This lesson gave me a much better understanding of what exactly Spring is and how these annotations work. 
+
 # 2.2) Spring Initializer
 The basic package hierarchy for the content-calendar is everything being kept under the src → main → Java → edu.depaul.contentcalendar package. In this package we can organize our sub-packages, including the controller, service, and model. This is important because everything should be kept under the main package for Spring to work correctly and we need to organize our packages so we can easily work with them. 
 
