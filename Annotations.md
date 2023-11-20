@@ -16,4 +16,19 @@ A combination of the @Controller annotation (which tells Spring that the class i
 Allows us to map specific web requests to our Spring Controller methods.
 
 # @GetMapping
-Tells Spring that our class is handling get requests and removes the need to set up an HTTP response.
+Tells Spring that we are handling GET requests and removes the need to set up an HTTP response.
+
+# @PathVariable
+An extremely useful annotation which allows us to extract part of the URI and use it as a method parameter.
+
+# @PostMapping
+Tells spring that we are handling POST requests and sets up handler methods which allow us to properly receive and process data.
+
+# @RequestBody
+
+
+# @PutMapping
+
+
+# @DeleteMapping
+
