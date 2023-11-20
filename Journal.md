@@ -1,5 +1,8 @@
 Welcome to my Spring-Boot journal!
 
+# 2:5) CRUD Operations
+Here we created all of our operations for our content calendar. We are not using a service package like we did in our Introduction API and our controller is talking directly to the repository. From what I know, I do not see this causing any problems as this seems to be able to function just as well. Quickly creating these CRUD operations in this lesson made me feel more comfortable with coding using Spring and I am learning a lot. 
+
 # 2:4) Spring MVC
 A record is a class which serves only to store immutable data. They can make storing data much easier and less complex. In our content calendar, we created a record for our content, which takes several parameters describing each piece of content. An enum contains a set of predefined, related values. For example, in our content calendar we created an enum to represent the progress status of our content, containing the values IDEA, IN_PROGRESS, COMPLETED, and PUBLISHED. 
 
