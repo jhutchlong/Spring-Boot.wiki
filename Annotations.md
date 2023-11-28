@@ -25,10 +25,10 @@ An extremely useful annotation which allows us to extract part of the URI and us
 Tells spring that we are handling POST requests and sets up handler methods which allow us to properly receive and process data.
 
 # @RequestBody
-
+Maps our HttpRequest body to a transfer or domain object, which allows automatic deserialization of the request onto a Java object. This is essential for our basic Spring API.
 
 # @PutMapping
-
+Tells Spring that we are handling a PUT request and to map PUT requests to our method. We have been using this for our update methods. 
 
 # @DeleteMapping
-
+Tells Spring that we are handling DELETE requests and maps these requests to our method.
